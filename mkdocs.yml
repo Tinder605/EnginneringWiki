@@ -45,7 +45,13 @@ nav:
   - Calendar: calendar.md
   - AWS:
       - Overview: aws/index.md
-      - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
+      - Deployment:
+          - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
+      - Serverless:
+          - SAM: aws/serverless/sam.md
+          - Lambda: aws/serverless/lambda.md
+      - Edge:
+          - CloudFront: aws/edge/cloudfront.md
   - Database:
       - Overview: database/index.md
       - MyBatis Interceptor: database/mybatis-interceptor.md

@@ -18,6 +18,15 @@ week_end: 2026-12-13
 
 - [SAM・Lambda・CloudFront のデプロイ](../aws/sam-lambda-cloudfront.md)
 
+### AWS / Edge
+
+- [Amazon CloudFront](../aws/edge/cloudfront.md)
+
+### AWS / Serverless
+
+- [AWS Lambda](../aws/serverless/lambda.md)
+- [AWS SAM](../aws/serverless/sam.md)
+
 ### Architecture
 
 - [MCP のツール連携](../architecture/mcp-tools.md)

@@ -7,7 +7,7 @@
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
 | --- | --- | --- | --- | --- | --- | --- |
 |   |   | 1 | 2 | 3 | [4 (5)](calendar.md#2026-12-04) | 5 |
-| 6 | 7 | 8 | 9 | 10 | [11 (5)](calendar.md#2026-12-11) | 12 |
+| 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
 | 20 | 21 | 22 | 23 | 24 | 25 | 26 |
 | 27 | 28 | 29 | 30 | 31 |   |   |
@@ -17,7 +17,10 @@
 - [MCP のツール連携](architecture/mcp-tools.md)
 - [Python Playwright でブラウザを操作する](architecture/playwright-python.md)
 - [ワークスペースを分けたバッチ検証](architecture/sandbox-batch-testing.md)
+- [Amazon CloudFront](aws/edge/cloudfront.md)
 - [SAM・Lambda・CloudFront のデプロイ](aws/sam-lambda-cloudfront.md)
+- [AWS Lambda](aws/serverless/lambda.md)
+- [AWS SAM](aws/serverless/sam.md)
 - [MyBatis Interceptor と異常系テスト](database/mybatis-interceptor.md)
 
 ## 2026-12-04
