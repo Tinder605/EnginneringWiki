@@ -10,6 +10,7 @@
 - 分野別記事には `date`（記事作成日）と `learned_on`（学んだ日）を付ける。後日に整理した場合も `date` を過去に戻さない。
 - Weekly は `templates/weekly.md` をもとに `docs/weekly/YYYY-month-week-N.md` に作る。週の名前は金曜日が属する月で付ける。`week_start` と `week_end` を月曜〜日曜で設定し、画像を1枚置く。`python scripts/update_weekly.py` で `learned_on` が対象週に入る分野別記事へのリンクを生成する。
 - 会話中の後からの訂正を優先し、計測条件や実装が不明な主張はそのまま一般化しない。
+- 技術記事には、データの流れ・比較・ライフサイクルを理解しやすくする図や表を積極的に入れる。Mermaid の図は本文の説明と一致させ、実装未確認の構成は概念図と明記する。
 - 記事を追加したら `python scripts/update_calendar.py` を実行し、トップページのカレンダーと日付別一覧を更新する。
 - `mkdocs build --strict` でリンクと構成を確認する。
 - 秘密情報、認証情報、顧客情報を公開用 Markdown に含めない。

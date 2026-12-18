@@ -40,8 +40,12 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Calendar: calendar.md
-  - AWS: aws/index.md
-  - Database: database/index.md
+  - AWS:
+      - 一覧: aws/index.md
+      - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
+  - Database:
+      - 一覧: database/index.md
+      - MyBatis Interceptor: database/mybatis-interceptor.md
   - Java:
       - 一覧: java/index.md
       - Jackson:
@@ -53,10 +57,15 @@ nav:
           - JNI とネイティブメモリ: java/native/jni-memory.md
       - Text:
           - Unicode と MS932: java/text/unicode-ms932.md
-  - Architecture: architecture/index.md
+  - Architecture:
+      - 一覧: architecture/index.md
+      - Playwright: architecture/playwright-python.md
+      - MCP: architecture/mcp-tools.md
+      - Sandbox / Batch: architecture/sandbox-batch-testing.md
   - Projects:
       - 一覧: projects/index.md
       - ランチ店舗アプリ: projects/lunchshop.md
   - Weekly:
       - 一覧: weekly/index.md
       - December Week 1, 2026: weekly/2026-december-week-1.md
+      - December Week 2, 2026: weekly/2026-december-week-2.md

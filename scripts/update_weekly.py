@@ -46,7 +46,8 @@ def render_links(week_path, start, end, articles):
     groups = defaultdict(list)
     for learned_on, title, path in articles:
         if learned_on is not None and start <= learned_on <= end:
-            folder = " / ".join(part.title() for part in path.relative_to(DOCS).parts[:-1])
+            labels = {"aws": "AWS", "java": "Java", "mcp": "MCP", "jni": "JNI"}
+            folder = " / ".join(labels.get(part, part.title()) for part in path.relative_to(DOCS).parts[:-1])
             target = Path("..") / path.relative_to(DOCS)
             groups[folder].append((title, target.as_posix()))
     if not groups:
