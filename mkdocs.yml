@@ -42,9 +42,21 @@ nav:
   - Calendar: calendar.md
   - AWS: aws/index.md
   - Database: database/index.md
-  - Java: java/index.md
+  - Java:
+      - 一覧: java/index.md
+      - Jackson:
+          - 変換コンテキストと属性: java/jackson/context-attributes.md
+      - Performance:
+          - 少数の固定データに対する探索: java/performance/primitive-search.md
+          - 2ビットの状態管理: java/performance/packed-status.md
+      - Native:
+          - JNI とネイティブメモリ: java/native/jni-memory.md
+      - Text:
+          - Unicode と MS932: java/text/unicode-ms932.md
   - Architecture: architecture/index.md
   - Projects:
       - 一覧: projects/index.md
       - ランチ店舗アプリ: projects/lunchshop.md
-  - Weekly: weekly/index.md
+  - Weekly:
+      - 一覧: weekly/index.md
+      - December Week 1, 2026: weekly/2026-december-week-1.md

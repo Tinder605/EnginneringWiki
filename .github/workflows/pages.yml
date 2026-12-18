@@ -27,6 +27,7 @@ jobs:
       - name: Build site
         run: |
           python scripts/update_calendar.py --check
+          python scripts/update_weekly.py --check
           mkdocs build --strict
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
