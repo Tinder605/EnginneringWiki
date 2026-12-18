@@ -25,7 +25,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Build site
-        run: mkdocs build --strict
+        run: |
+          python scripts/update_calendar.py --check
+          mkdocs build --strict
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v4

@@ -4,6 +4,7 @@ docs_dir: docs
 site_dir: public
 theme:
   name: material
+  custom_dir: overrides
   language: ja
   palette:
     - scheme: default
@@ -38,6 +39,7 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Home: index.md
+  - Calendar: calendar.md
   - AWS: aws/index.md
   - Database: database/index.md
   - Java: java/index.md
