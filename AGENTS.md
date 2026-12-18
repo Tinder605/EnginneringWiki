@@ -5,12 +5,12 @@
 - 技術的な主張には可能な範囲で公式資料や実装コミットへのリンクを付ける。
 - 新しい記事は `docs/` 配下に置き、`mkdocs.yml` のナビゲーションに登録する。
 - 記事は分野・プロジェクト別のフォルダに置く。日付別フォルダには移動しない。
-- 記事の先頭に `date: YYYY-MM-DD` の front matter を付ける。これは記事を作成した日とする。更新日は必要な場合だけ `updated: YYYY-MM-DD` を追加する。
+- 記事の先頭に `date: YYYY-MM-DD` の front matter を付ける。分野別記事では学んだ日とし、後から作成した場合は `created: YYYY-MM-DD` に作成日を別記する。更新日は必要な場合だけ `updated: YYYY-MM-DD` を追加する。
 - 金曜日の振り返りでは、ユーザーが話した学びを分野別フォルダの記事に記録する。必要ならサブフォルダを作り、`mkdocs.yml` のサイドバーにも同じ階層を登録する。ユーザーが話していない実装や成果は補わない。
-- 分野別記事には `date`（記事作成日）と `learned_on`（学んだ日）を付ける。後日に整理した場合も `date` を過去に戻さない。
-- Weekly は `templates/weekly.md` をもとに `docs/weekly/YYYY-month-week-N.md` に作る。週の名前は金曜日が属する月で付ける。`week_start` と `week_end` を月曜〜日曜で設定し、画像を1枚置く。`python scripts/update_weekly.py` で `learned_on` が対象週に入る分野別記事へのリンクを生成する。
+- 第1週の分野別記事は `date: 2026-12-04`、第2週は `date: 2026-12-11` のように、振り返りの金曜日を記録する。
+- Weekly は `templates/weekly.md` をもとに `docs/weekly/YYYY-month-week-N.md` に作る。週の名前は金曜日が属する月で付ける。`week_start` と `week_end` を月曜〜日曜で設定し、画像を1枚置く。`python scripts/update_weekly.py` で `date` が対象週に入る分野別記事へのリンクを生成する。
 - 会話中の後からの訂正を優先し、計測条件や実装が不明な主張はそのまま一般化しない。
 - 技術記事には、データの流れ・比較・ライフサイクルを理解しやすくする図や表を積極的に入れる。Mermaid の図は本文の説明と一致させ、実装未確認の構成は概念図と明記する。
-- 記事を追加したら `python scripts/update_calendar.py` を実行し、トップページのカレンダーと日付別一覧を更新する。
+- 記事を追加したら `python scripts/update_calendar.py` を実行し、分野別記事の `date` からトップページのカレンダーと日付別一覧を更新する。Weekly 自体はカレンダーに重複掲載しない。
 - `mkdocs build --strict` でリンクと構成を確認する。
 - 秘密情報、認証情報、顧客情報を公開用 Markdown に含めない。

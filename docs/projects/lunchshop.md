@@ -1,5 +1,7 @@
 ---
 date: 2026-12-13
+weekly: false
+calendar: false
 ---
 
 # ランチ店舗アプリ

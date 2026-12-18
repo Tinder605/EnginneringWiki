@@ -18,18 +18,20 @@ END = "<!-- calendar:end -->"
 def articles_by_date():
     articles = defaultdict(list)
     for path in sorted(DOCS.rglob("*.md")):
-        if path.name in {"index.md", "calendar.md"}:
+        if path.name in {"index.md", "calendar.md"} or "weekly" in path.relative_to(DOCS).parts:
             continue
         source = path.read_text(encoding="utf-8")
         front_matter = re.match(r"\A---\s*\n(.*?)\n---\s*\n", source, re.S)
+        if front_matter and re.search(r"^calendar:\s*false\s*$", front_matter.group(1), re.M):
+            continue
         match = re.search(r"^date:\s*(\d{4}-\d{2}-\d{2})\s*$", front_matter.group(1), re.M) if front_matter else None
         if not match:
             raise ValueError(f"{path.relative_to(ROOT)}: date: YYYY-MM-DD が必要です")
-        created = date.fromisoformat(match.group(1))
+        recorded = date.fromisoformat(match.group(1))
         title = re.search(r"^# (.+)$", source, re.M)
         if not title:
             raise ValueError(f"{path.relative_to(ROOT)}: H1 見出しが必要です")
-        articles[created].append((title.group(1), path.relative_to(DOCS).as_posix()))
+        articles[recorded].append((title.group(1), path.relative_to(DOCS).as_posix()))
     return articles
 
 
@@ -83,7 +85,7 @@ def main():
     _, tail = remainder.split(END, 1)
     expected_home = head + START + "\n" + home_calendar + "\n" + END + tail
 
-    archive = ["# 日付から探す", "", "記事は分野別フォルダで管理しています。作成日から記事を探せます。", ""]
+    archive = ["# 日付から探す", "", "記事は分野別フォルダで管理しています。記事の記録対象日から探せます。", ""]
     for year, month in months:
         archive.extend([month_table(year, month, articles, "calendar.md"), ""])
         for day in sorted((d for d in articles if (d.year, d.month) == (year, month)), reverse=True):

@@ -1,5 +1,6 @@
 ---
 date: YYYY-MM-DD
+created: YYYY-MM-DD
 week_start: YYYY-MM-DD
 week_end: YYYY-MM-DD
 ---
@@ -15,7 +16,7 @@ week_end: YYYY-MM-DD
 <!-- weekly-links:start -->
 <!-- weekly-links:end -->
 
-<!-- 分野別記事に learned_on を設定し、python scripts/update_weekly.py でリンクを生成する。 -->
+<!-- 分野別記事に振り返りの金曜日を date として設定し、python scripts/update_weekly.py でリンクを生成する。 -->
 
 ## 振り返り
 

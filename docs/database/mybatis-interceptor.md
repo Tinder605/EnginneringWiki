@@ -1,6 +1,6 @@
 ---
-date: 2026-12-19
-learned_on: 2026-12-11
+date: 2026-12-11
+created: 2026-12-19
 ---
 
 # MyBatis Interceptor と異常系テスト

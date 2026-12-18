@@ -1,6 +1,6 @@
 ---
-date: 2026-12-19
-learned_on: 2026-12-04
+date: 2026-12-04
+created: 2026-12-19
 ---
 
 # Unicode と MS932 の変換

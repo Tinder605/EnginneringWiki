@@ -3,7 +3,10 @@
 {% block content %}
   {% if page and page.meta and page.meta.date %}
     <p class="wiki-dates">
-      作成日: <time datetime="{{ page.meta.date | e }}">{{ page.meta.date | e }}</time>
+      記録日: <time datetime="{{ page.meta.date | e }}">{{ page.meta.date | e }}</time>
+      {% if page.meta.created %}
+        · 作成日: <time datetime="{{ page.meta.created | e }}">{{ page.meta.created | e }}</time>
+      {% endif %}
       {% if page.meta.updated %}
         · 更新日: <time datetime="{{ page.meta.updated | e }}">{{ page.meta.updated | e }}</time>
       {% endif %}

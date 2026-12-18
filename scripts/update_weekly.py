@@ -1,4 +1,4 @@
-"""Generate weekly links from the learned_on dates of topic articles."""
+"""Generate weekly links from the dates of topic articles."""
 
 import argparse
 import re
@@ -34,18 +34,20 @@ def topic_articles():
             continue
         source = path.read_text(encoding="utf-8")
         meta = metadata(source, path)
-        learned_on = parsed_date(meta, "learned_on", path) if "learned_on" in meta else None
+        if meta.get("weekly", "true").lower() == "false":
+            continue
+        article_date = parsed_date(meta, "date", path)
         title = re.search(r"^# (.+)$", source, re.M)
         if not title:
             raise ValueError(f"{path.relative_to(ROOT)}: H1 見出しが必要です")
-        articles.append((learned_on, title.group(1), path))
+        articles.append((article_date, title.group(1), path))
     return articles
 
 
 def render_links(week_path, start, end, articles):
     groups = defaultdict(list)
-    for learned_on, title, path in articles:
-        if learned_on is not None and start <= learned_on <= end:
+    for article_date, title, path in articles:
+        if start <= article_date <= end:
             labels = {"aws": "AWS", "java": "Java", "mcp": "MCP", "jni": "JNI"}
             folder = " / ".join(labels.get(part, part.title()) for part in path.relative_to(DOCS).parts[:-1])
             target = Path("..") / path.relative_to(DOCS)
