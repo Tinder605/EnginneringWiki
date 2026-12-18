@@ -1,0 +1,48 @@
+site_name: Takashi's Engineering Wiki
+site_description: 開発で学んだ技術と設計判断の記録
+docs_dir: docs
+site_dir: public
+theme:
+  name: material
+  language: ja
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: ダークモードに切り替え
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: ライトモードに切り替え
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+plugins:
+  - search:
+      lang: ja
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - AWS: aws/index.md
+  - Database: database/index.md
+  - Java: java/index.md
+  - Architecture: architecture/index.md
+  - Projects:
+      - 一覧: projects/index.md
+      - ランチ店舗アプリ: projects/lunchshop.md
+  - Weekly: weekly/index.md
