@@ -55,6 +55,7 @@ nav:
   - Database:
       - Overview: database/index.md
       - MyBatis Interceptor: database/mybatis-interceptor.md
+      - Oracle RAC / Cache Fusion: database/oracle-rac-cache-fusion.md
   - Java:
       - Overview: java/index.md
       - Jackson:
@@ -66,11 +67,19 @@ nav:
           - JNI とネイティブメモリ: java/native/jni-memory.md
       - Text:
           - Unicode と MS932: java/text/unicode-ms932.md
+      - Spring:
+          - AOP / JDK・CGLIB Proxy: java/spring/aop-proxies.md
+          - Self-invocation: java/spring/self-invocation.md
   - Architecture:
       - Overview: architecture/index.md
       - Playwright: architecture/playwright-python.md
       - MCP: architecture/mcp-tools.md
       - Sandbox / Batch: architecture/sandbox-batch-testing.md
+      - Scripts / Skills / MCP: architecture/scripts-skills-mcp.md
+  - Tools:
+      - Overview: tools/index.md
+      - patch / rsync: tools/patch-rsync.md
+      - 7z / Encoding: tools/7zip-encoding.md
   - Projects:
       - Overview: projects/index.md
       - ランチ店舗アプリ: projects/lunchshop.md
@@ -78,3 +87,4 @@ nav:
       - Overview: weekly/index.md
       - December Week 1, 2026: weekly/2026-december-week-1.md
       - December Week 2, 2026: weekly/2026-december-week-2.md
+      - December Week 3, 2026: weekly/2026-december-week-3.md
