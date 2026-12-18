@@ -1,6 +1,6 @@
 # Takashi's Engineering Wiki
 
-Markdown を正本として管理し、MkDocs と Material for MkDocs で閲覧用サイトを生成します。GitLab のデフォルトブランチへの push 後、GitLab CI/CD が Pages に公開します。
+Markdown を正本として管理し、MkDocs と Material for MkDocs で閲覧用サイトを生成します。`main` への push 後、GitHub Actions が GitHub Pages に公開します。Pull Request ではビルドだけを検証します。
 
 ## ローカルで確認
 
@@ -15,14 +15,13 @@ mkdocs serve
 
 表示先は `http://127.0.0.1:8000/` です。公開用ビルドを確認するには `mkdocs build --strict` を実行します。
 
-## GitLab Pages に公開
+## GitHub Pages に公開
 
-1. GitLab にこのリポジトリ用のプロジェクトを作成します。
-2. GitLab のリモートを追加し、デフォルトブランチを push します。既存の `origin` は GitHub を指しているため、例えば `git remote add gitlab <GitLab のリポジトリ URL>` を使用します。
-3. CI/CD の `validate` と `deploy-pages` が成功したら、GitLab の **Deploy > Pages** でサイト URL を確認します。
-4. 個人専用にする場合は、プロジェクトを Private にしたうえで **Settings > General > Visibility, project features, permissions > Pages** のアクセス制御を **Only Project Members** に設定し、ログアウト状態でも閲覧できないことを確認します。設定できない場合は GitLab インスタンス管理者に Pages access control の有効化を依頼します。
+1. GitHub のリポジトリで **Settings > Pages > Build and deployment > Source** を **GitHub Actions** に設定します。
+2. `main` に push します。`.github/workflows/pages.yml` が依存関係のインストール、`mkdocs build --strict`、Pages への公開を実行します。
+3. **Actions** で成功を確認し、**Settings > Pages** に表示される URL を開きます。
 
-GitLab Pages のアクセス制御は、リポジトリの公開範囲とは別に確認してください。URL が決まるまで `site_url` は設定していません。
+GitHub Pages のサイトは、リポジトリが Private でも公開される場合があります。個人専用の閲覧制限が必要なら、公開前に Pages の可視性を確認してください。URL が決まるまで `site_url` は設定していません。
 
 ## 記事を追加
 
