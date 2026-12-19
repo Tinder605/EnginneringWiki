@@ -23,6 +23,10 @@ mkdocs serve
 
 GitHub Pages のサイトは、リポジトリが Private でも公開される場合があります。個人専用の閲覧制限が必要なら、公開前に Pages の可視性を確認してください。URL が決まるまで `site_url` は設定していません。
 
+## アクセス解析
+
+全ページの `<head>` で Google Tag Manager コンテナ `GTM-5KW8ZV5V` を読み込みます。Google Analytics 4 でアクセス数や流入元を確認するには、Tag Manager 側で GA4 の Google タグを設定・公開してください。コードの設置だけでは GA4 への計測送信は始まりません。
+
 ## 記事を追加
 
 - `docs/` の分野・プロジェクト別フォルダに Markdown を追加し、`mkdocs.yml` の `nav` に追加します。日付別フォルダは作りません。
