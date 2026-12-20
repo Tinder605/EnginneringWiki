@@ -9,8 +9,22 @@
 |   |   | 1 | 2 | 3 | [4 (5)](calendar.md#2026-12-04) | 5 |
 | 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | [18 (6)](calendar.md#2026-12-18) | [19](calendar.md#2026-12-19) |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
+| [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | 25 | 26 |
 | 27 | 28 | 29 | 30 | 31 |   |   |
+
+## 2026-12-20
+
+- [3.1.1　ハッシュインデックス](database/ddia/3-1-1-hash-indexes.md)
+- [3.1.2　SSTableとLSMツリー](database/ddia/3-1-2-sstable-lsm.md)
+- [3.1.3　Bツリー](database/ddia/3-1-3-btree.md)
+- [3.1.4　BツリーとLSMツリーの比較](database/ddia/3-1-4-btree-lsm-comparison.md)
+- [3.1.5　その他のインデックス構造](database/ddia/3-1-5-other-indexes.md)
+- [3.2　トランザクション処理か、分析処理か？](database/ddia/3-2-oltp-olap.md)
+- [3.3　列指向ストレージ](database/ddia/3-3-column-storage.md)
+- [応用編：Cassandra、AWS、Rendezと他章への接続](database/ddia/3-applications.md)
+- [実験編：自分で第3章の仕組みを確かめる](database/ddia/3-experiments.md)
+- [DDIA 第3章 ストレージと抽出](database/ddia/3-overview.md)
+- [まとめ：誤解を一気に復習](database/ddia/3-review.md)
 
 ## 2026-12-19
 
