@@ -56,6 +56,8 @@ nav:
       - Overview: database/index.md
       - MyBatis Interceptor: database/mybatis-interceptor.md
       - Oracle RAC / Cache Fusion: database/oracle-rac-cache-fusion.md
+      - DDIA:
+          - 2.1 リレーショナルモデルとドキュメントモデル: database/ddia/2-1-relational-document.md
   - Java:
       - Overview: java/index.md
       - Jackson:

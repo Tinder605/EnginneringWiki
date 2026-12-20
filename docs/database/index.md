@@ -6,3 +6,4 @@ DynamoDB、Replication、Quorum、B-Tree / LSM などの学習メモを追加す
 
 - [MyBatis Interceptor と異常系テスト](mybatis-interceptor.md)
 - [Oracle RAC と Cache Fusion](oracle-rac-cache-fusion.md)
+- [DDIA 2.1 リレーショナルモデルとドキュメントモデル](ddia/2-1-relational-document.md)
