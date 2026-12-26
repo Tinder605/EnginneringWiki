@@ -45,6 +45,7 @@ nav:
   - Calendar: calendar.md
   - AWS:
       - Overview: aws/index.md
+      - Aurora のインスタンスと共有ストレージ: aws/aurora-architecture.md
       - Deployment:
           - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
       - Serverless:
@@ -72,6 +73,7 @@ nav:
           - 復習・参考資料: database/ddia/3-review.md
   - Java:
       - Overview: java/index.md
+      - JBoss EAP / WildFly の役割: java/jboss-application-platform.md
       - Jackson:
           - 変換コンテキストと属性: java/jackson/context-attributes.md
       - Performance:
@@ -86,19 +88,25 @@ nav:
           - Self-invocation: java/spring/self-invocation.md
   - Architecture:
       - Overview: architecture/index.md
+      - Ansible で構成とデプロイを管理する: architecture/ansible-deployment.md
+      - Docker と Podman：デーモンレスの意味: architecture/docker-podman-daemonless.md
       - Playwright: architecture/playwright-python.md
       - MCP: architecture/mcp-tools.md
       - Sandbox / Batch: architecture/sandbox-batch-testing.md
       - Scripts / Skills / MCP: architecture/scripts-skills-mcp.md
   - Tools:
       - Overview: tools/index.md
+      - ripgrep で文字コードを指定して検索する: tools/ripgrep-encoding.md
       - patch / rsync: tools/patch-rsync.md
       - 7z / Encoding: tools/7zip-encoding.md
   - Projects:
       - Overview: projects/index.md
+      - Redmine と SharePoint の記載突合案: projects/redmine-sharepoint-reconciliation.md
+      - 公共施設予約の通知・承認フロー案: projects/public-facility-reservation.md
       - ランチ店舗アプリ: projects/lunchshop.md
   - Weekly:
       - Overview: weekly/index.md
       - December Week 1, 2026: weekly/2026-december-week-1.md
       - December Week 2, 2026: weekly/2026-december-week-2.md
       - December Week 3, 2026: weekly/2026-december-week-3.md
+      - December Week 4, 2026: weekly/2026-december-week-4.md

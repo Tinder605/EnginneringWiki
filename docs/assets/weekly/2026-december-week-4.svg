@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">December Week 4: 学びの地図</title>
+  <desc id="desc">構成管理、実行基盤、データベース、自動化の四つの領域を並べた概念図。</desc>
+  <rect width="1200" height="675" fill="#102337"/>
+  <circle cx="1100" cy="80" r="220" fill="#1c4562" opacity=".5"/>
+  <text x="72" y="91" fill="#8dd7cc" font-family="sans-serif" font-size="25" font-weight="700">WEEKLY COMMIT · 2026.12.21–27</text>
+  <text x="72" y="151" fill="#ffffff" font-family="sans-serif" font-size="45" font-weight="700">アプリを支える層をつなぐ</text>
+  <text x="72" y="192" fill="#c3d5e4" font-family="sans-serif" font-size="23">構成管理から実行基盤、データ、運用の自動化まで</text>
+  <g font-family="sans-serif">
+    <rect x="72" y="253" width="505" height="142" rx="18" fill="#1b4058" stroke="#3d7790"/>
+    <text x="105" y="302" fill="#8dd7cc" font-size="25" font-weight="700">01  構成管理</text>
+    <text x="105" y="348" fill="#ffffff" font-size="24">Ansible · デプロイと再実行</text>
+    <rect x="623" y="253" width="505" height="142" rx="18" fill="#1b4058" stroke="#3d7790"/>
+    <text x="656" y="302" fill="#8dd7cc" font-size="25" font-weight="700">02  実行基盤</text>
+    <text x="656" y="348" fill="#ffffff" font-size="24">Podman · JBoss · プロセス</text>
+    <rect x="72" y="425" width="505" height="142" rx="18" fill="#1b4058" stroke="#3d7790"/>
+    <text x="105" y="474" fill="#8dd7cc" font-size="25" font-weight="700">03  データベース</text>
+    <text x="105" y="520" fill="#ffffff" font-size="24">Aurora · インスタンスと共有ストレージ</text>
+    <rect x="623" y="425" width="505" height="142" rx="18" fill="#1b4058" stroke="#3d7790"/>
+    <text x="656" y="474" fill="#8dd7cc" font-size="25" font-weight="700">04  自動化の構想</text>
+    <text x="656" y="520" fill="#ffffff" font-size="24">突合 · LINE 承認 · ripgrep</text>
+    <text x="72" y="626" fill="#a6bed0" font-size="19">技術の関係を示す概念図 · 実環境の構成ではありません</text>
+  </g>
+</svg>

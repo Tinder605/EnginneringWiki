@@ -10,5 +10,6 @@ AWS のサービスを、単独の役割と組み合わせ方の両方から学�
 | Compute | [AWS Lambda](serverless/lambda.md) | イベント、Function URL、同時実行、IAM |
 | Edge / 配信 | [Amazon CloudFront](edge/cloudfront.md) | オリジン、キャッシュキー、OAC |
 | 構成例 | [SAM・Lambda・CloudFront のデプロイ](sam-lambda-cloudfront.md) | 各サービスを組み合わせるときの値の受け渡し |
+| Database | [Aurora のインスタンスと共有ストレージ](aurora-architecture.md) | AZ、インスタンス、ストレージの区別 |
 
 最初は各サービスの役割を読み、次に構成例へ戻ると、`template.yaml` の定義とリクエストの流れを結び付けやすい。IAM、S3、API Gateway などは今後必要に応じて独立した記事にする。

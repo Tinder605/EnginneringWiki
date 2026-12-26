@@ -9,8 +9,18 @@
 |   |   | 1 | 2 | 3 | [4 (5)](calendar.md#2026-12-04) | 5 |
 | 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | [18 (6)](calendar.md#2026-12-18) | [19](calendar.md#2026-12-19) |
-| [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | 25 | 26 |
+| [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | [25 (7)](calendar.md#2026-12-25) | 26 |
 | 27 | 28 | 29 | 30 | 31 |   |   |
+
+## 2026-12-25
+
+- [Ansible で構成とデプロイを管理する](architecture/ansible-deployment.md)
+- [Docker と Podman：デーモンレスの意味](architecture/docker-podman-daemonless.md)
+- [Aurora のインスタンスと共有ストレージ](aws/aurora-architecture.md)
+- [JBoss EAP / WildFly の役割](java/jboss-application-platform.md)
+- [公共施設予約の通知・承認フロー案](projects/public-facility-reservation.md)
+- [Redmine と SharePoint の記載突合案](projects/redmine-sharepoint-reconciliation.md)
+- [ripgrep で文字コードを指定して検索する](tools/ripgrep-encoding.md)
 
 ## 2026-12-20
 
