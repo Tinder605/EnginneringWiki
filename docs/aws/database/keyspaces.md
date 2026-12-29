@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-30
 ---
 
 # Amazon Keyspaces：Cassandra 互換とキー設計

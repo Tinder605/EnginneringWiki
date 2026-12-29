@@ -1,5 +1,32 @@
 # AWS データベース
 
+2026年12月27日の [AWS データベースサービス × DDIA 技術学習まとめ](saa-ddia-review.md) は、8サービスをデータモデル、レプリケーション、パーティショニング、整合性、用途から整理した総復習ノート。12月29日の問題演習は下記のサービス別記事と採点結果を参照。
+
+## 全体像
+
+![AWS データベース × DDIA 総復習。DynamoDB、ElastiCache、Keyspaces、Neptune、QLDB、RDS、Redshift、Timestream](../../assets/aws/database/saa-ddia-review.png)
+
+2026年12月27日の学習用インフォグラフィック。提供状況や公開設計に関する補足は [総復習の記事](saa-ddia-review.md) と下記の個別記事を参照。
+
+```mermaid
+flowchart TB
+  App[業務アプリ] --> OLTP[RDS / DynamoDB / Keyspaces]
+  App <--> Cache[ElastiCache]
+  App --> Graph[Neptune: 関係探索]
+  App --> Ledger[QLDB: 台帳の概念<br/>サポート終了]
+  OLTP --> ETL[データ連携・ETL]
+  ETL --> Analytics[Redshift: 分析]
+  S3[S3: データレイク] -->|外部テーブル| Analytics
+  Sensor[IoT・メトリクス] --> Stream[収集・ストリーム加工]
+  Stream --> TS[Timestream: 時系列保存]
+  Analytics --> BI[可視化・分析]
+  TS --> BI
+```
+
+用途の概念図であり、特定の実装や提供中のサービス構成を表すものではない。QLDB はサポート終了済みで、Timestream の提供形態については [時系列 DB の記事](timestream.md) を参照。
+
+## サービス別演習
+
 [共有会話の問題演習](https://chatgpt.com/share/6b335f74-ffe8-83ec-aa66-606aa604b47a)をサービス別に整理した。四択は **9/10**、記述式は回答した6問で **36/60**。記述式の Q15・Q16・Q17・Q20 は未回答であり、以下の記事の解説は復習用の補足であって採点済み回答ではない。図はすべて構成や処理を説明する**概念図**で、実際にデプロイした構成ではない。
 
 | サービス | 問題 | 学んだ点・復習点 |

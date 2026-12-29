@@ -18,6 +18,10 @@ week_end: 2026-12-27
 
 - [Aurora のインスタンスと共有ストレージ](../aws/aurora-architecture.md)
 
+### AWS / Database
+
+- [AWSデータベースサービス × DDIA 技術学習まとめ](../aws/database/saa-ddia-review.md)
+
 ### Architecture
 
 - [Ansible で構成とデプロイを管理する](../architecture/ansible-deployment.md)
@@ -43,7 +47,7 @@ week_end: 2026-12-27
 
 業務では `rg` の日本語検索と文字コードを調べ、Redmine と SharePoint の記載突合を検討した。個人開発では、LINE の Postback を使う承認フローを考えた。いずれの自動化も、共有会話から実装や本番動作は確認できていない。
 
-振り返り会話では DDIA の学習にも触れているが、後から「DDIA 以外の内容でまとめて」と指定されたため、この週の記事には含めていない。
+振り返り会話では DDIA の学習にも触れているが、後から「DDIA 以外の内容でまとめて」と指定されたため、12月26日の振り返り内容としては含めていない。12月27日に別途学習した AWS × DDIA の総復習ノートは、学習日を基準に上のリンク一覧に掲載した。
 
 ## 次に試すこと
 

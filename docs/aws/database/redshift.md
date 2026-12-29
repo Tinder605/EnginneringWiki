@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-30
 ---
 
 # Amazon Redshift Spectrum：S3 上の Parquet を分析する

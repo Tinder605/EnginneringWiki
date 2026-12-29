@@ -48,6 +48,7 @@ nav:
       - Aurora のインスタンスと共有ストレージ: aws/aurora-architecture.md
       - Database:
           - Overview: aws/database/index.md
+          - AWS SAA × DDIA 総復習: aws/database/saa-ddia-review.md
           - DynamoDB: aws/database/dynamodb.md
           - ElastiCache: aws/database/elasticache.md
           - Keyspaces: aws/database/keyspaces.md
@@ -56,6 +57,9 @@ nav:
           - RDS: aws/database/rds.md
           - Redshift: aws/database/redshift.md
           - Timestream: aws/database/timestream.md
+      - Network:
+          - Overview: aws/network/index.md
+          - AWS SAA ネットワーク総復習: aws/network/saa-review.md
       - Deployment:
           - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
       - Serverless:
