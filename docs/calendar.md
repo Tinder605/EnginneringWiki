@@ -10,7 +10,18 @@
 | 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | [18 (6)](calendar.md#2026-12-18) | [19](calendar.md#2026-12-19) |
 | [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | [25 (7)](calendar.md#2026-12-25) | 26 |
-| 27 | 28 | 29 | 30 | 31 |   |   |
+| 27 | 28 | [29 (8)](calendar.md#2026-12-29) | 30 | 31 |   |   |
+
+## 2026-12-29
+
+- [Amazon DynamoDB：読み取り整合性とクオラム](aws/database/dynamodb.md)
+- [Amazon ElastiCache：Pub/Sub とキャッシュの効果](aws/database/elasticache.md)
+- [Amazon Keyspaces：Cassandra 互換とキー設計](aws/database/keyspaces.md)
+- [Amazon Neptune：関係をたどるグラフ](aws/database/neptune.md)
+- [Amazon QLDB：ジャーナルと LSM ツリーの違い](aws/database/qldb.md)
+- [Amazon RDS：2種類の Multi-AZ 配置](aws/database/rds.md)
+- [Amazon Redshift Spectrum：S3 上の Parquet を分析する](aws/database/redshift.md)
+- [Amazon Timestream：時系列データと IoT 構成例](aws/database/timestream.md)
 
 ## 2026-12-25
 

@@ -46,6 +46,16 @@ nav:
   - AWS:
       - Overview: aws/index.md
       - Aurora のインスタンスと共有ストレージ: aws/aurora-architecture.md
+      - Database:
+          - Overview: aws/database/index.md
+          - DynamoDB: aws/database/dynamodb.md
+          - ElastiCache: aws/database/elasticache.md
+          - Keyspaces: aws/database/keyspaces.md
+          - Neptune: aws/database/neptune.md
+          - QLDB: aws/database/qldb.md
+          - RDS: aws/database/rds.md
+          - Redshift: aws/database/redshift.md
+          - Timestream: aws/database/timestream.md
       - Deployment:
           - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
       - Serverless:
