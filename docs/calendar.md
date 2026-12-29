@@ -10,9 +10,25 @@
 | 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | [18 (6)](calendar.md#2026-12-18) | [19](calendar.md#2026-12-19) |
 | [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | [25 (7)](calendar.md#2026-12-25) | 26 |
-| [27](calendar.md#2026-12-27) | 28 | 29 | [30 (9)](calendar.md#2026-12-30) | 31 |   |   |
+| [27](calendar.md#2026-12-27) | 28 | [29 (8)](calendar.md#2026-12-29) | [30 (13)](calendar.md#2026-12-30) | 31 |   |   |
 
 ## 2026-12-30
+
+- [AWS Client VPN：個人端末からのリモート接続](aws/network/client-vpn.md)
+- [AWS Direct Connect：専用ネットワーク接続](aws/network/direct-connect.md)
+- [Elastic IP：リージョン内の固定パブリック IPv4](aws/network/elastic-ip.md)
+- [Elastic Load Balancing：ALB・NLB・GWLB・CLB](aws/network/elastic-load-balancing.md)
+- [AWS Global Accelerator：グローバルな固定入口](aws/network/global-accelerator.md)
+- [NAT Gateway：Private Subnet からの外向き通信](aws/network/nat-gateway.md)
+- [Amazon Route 53：DNS ルーティング](aws/network/route53.md)
+- [AWS SAA：ネットワーク総復習](aws/network/saa-review.md)
+- [AWS Site-to-Site VPN：拠点と AWS の接続](aws/network/site-to-site-vpn.md)
+- [AWS Transit Gateway：複数ネットワークのハブ](aws/network/transit-gateway.md)
+- [VPC Endpoint と AWS PrivateLink：AWS サービスへの経路](aws/network/vpc-endpoints.md)
+- [VPC Peering：2つの VPC を直接接続](aws/network/vpc-peering.md)
+- [Amazon VPC：CIDR・サブネット・経路と許可](aws/network/vpc.md)
+
+## 2026-12-29
 
 - [Amazon DynamoDB：読み取り整合性とクオラム](aws/database/dynamodb.md)
 - [Amazon ElastiCache：Pub/Sub とキャッシュの効果](aws/database/elasticache.md)
@@ -22,7 +38,6 @@
 - [Amazon RDS：2種類の Multi-AZ 配置](aws/database/rds.md)
 - [Amazon Redshift Spectrum：S3 上の Parquet を分析する](aws/database/redshift.md)
 - [Amazon Timestream：時系列データと IoT 構成例](aws/database/timestream.md)
-- [AWS SAA：ネットワーク総復習](aws/network/saa-review.md)
 
 ## 2026-12-27
 

@@ -60,6 +60,18 @@ nav:
       - Network:
           - Overview: aws/network/index.md
           - AWS SAA ネットワーク総復習: aws/network/saa-review.md
+          - Amazon VPC: aws/network/vpc.md
+          - NAT Gateway: aws/network/nat-gateway.md
+          - VPC Peering: aws/network/vpc-peering.md
+          - Transit Gateway: aws/network/transit-gateway.md
+          - Client VPN: aws/network/client-vpn.md
+          - Site-to-Site VPN: aws/network/site-to-site-vpn.md
+          - Direct Connect: aws/network/direct-connect.md
+          - Elastic Load Balancing: aws/network/elastic-load-balancing.md
+          - Elastic IP: aws/network/elastic-ip.md
+          - Global Accelerator: aws/network/global-accelerator.md
+          - VPC Endpoint / PrivateLink: aws/network/vpc-endpoints.md
+          - Route 53: aws/network/route53.md
       - Deployment:
           - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
       - Serverless:

@@ -1,6 +1,6 @@
 # AWS ネットワーク
 
-VPC 内外の接続、通信経路、負荷分散、AWS サービスへのプライベート接続、DNS の振り分けを整理する。2026年12月30日の [SAA ネットワーク総復習](saa-review.md) に詳しい仕組み・比較・復習問題を掲載した。
+VPC 内外の接続、通信経路、負荷分散、AWS サービスへのプライベート接続、DNS の振り分けをサービスごとに整理した。比較と復習問題は [SAA ネットワーク総復習](saa-review.md) にまとめた。
 
 ## 全体像
 
@@ -31,15 +31,20 @@ flowchart TB
 
 DNS は接続先の名前解決を行うものであり、通信パケットが Route 53 を経由するという意味ではない。
 
-| 分類 | サービス・考え方 | 学習する観点 |
+| 分類 | 記事 | 主な観点 |
 | --- | --- | --- |
-| [ネットワークの基本](saa-review.md#vpc-cidr) | VPC、CIDR、サブネット | ネットワークの境界と IP アドレス |
-| [ネットワーク間接続](saa-review.md#network-connectivity) | VPC Peering、Transit Gateway、Client VPN、Site-to-Site VPN、Direct Connect | 接続元・接続先・暗号化・推移性 |
-| [経路制御](saa-review.md#routing) | IGW、NAT Gateway、ルートテーブル、Security Group、Network ACL | 経路と通信許可の違い |
-| [負荷分散](saa-review.md#load-balancing) | ALB、NLB、GWLB、CLB | プロトコルと OSI 参照モデル |
-| [固定 IP](saa-review.md#static-ip) | Elastic IP、Global Accelerator | リージョン内の固定入口とグローバル入口 |
-| [プライベート接続](saa-review.md#vpc-endpoints) | Interface Endpoint、Gateway Endpoint | ENI とルートテーブル |
-| [DNS](saa-review.md#route53) | Route 53 | Weighted、Latency、Geolocation など |
+| VPC 基本 | [Amazon VPC](vpc.md) | CIDR、サブネット、IGW、ルート、SG / NACL |
+| 外向き通信 | [NAT Gateway](nat-gateway.md) | Private Subnet からの通信 |
+| VPC 間 | [VPC Peering](vpc-peering.md) | 直接接続、非推移性 |
+| 複数ネットワーク | [Transit Gateway](transit-gateway.md) | ハブと経路管理 |
+| 個人端末 | [Client VPN](client-vpn.md) | リモートアクセス |
+| 拠点 | [Site-to-Site VPN](site-to-site-vpn.md) | IPsec、VGW / TGW |
+| 専用接続 | [Direct Connect](direct-connect.md) | 専用経路と暗号化 |
+| 負荷分散 | [Elastic Load Balancing](elastic-load-balancing.md) | ALB / NLB / GWLB / CLB |
+| 固定 IP | [Elastic IP](elastic-ip.md) | リージョン内の固定 IPv4 |
+| グローバル入口 | [Global Accelerator](global-accelerator.md) | Anycast IP、複数リージョン |
+| プライベート接続 | [VPC Endpoint / PrivateLink](vpc-endpoints.md) | Interface 型と Gateway 型 |
+| DNS | [Route 53](route53.md) | Weighted、Latency、Geolocation など |
 
 ## 関連記事
 
