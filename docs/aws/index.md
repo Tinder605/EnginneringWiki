@@ -8,6 +8,7 @@ AWS のサービスを、単独の役割と組み合わせ方の両方から学�
 | --- | --- | --- |
 | Infrastructure as Code | [AWS SAM](serverless/sam.md) | CloudFormation との関係、ビルドとデプロイ、Outputs |
 | Compute | [AWS Lambda](serverless/lambda.md) | イベント、Function URL、同時実行、IAM |
+| Container / Serverless | [サービス別の一覧](serverless/index.md) | ECS、EKS、Fargate、Anywhere、Hybrid Nodes の役割と障害時の動き |
 | Edge / 配信 | [Amazon CloudFront](edge/cloudfront.md) | オリジン、キャッシュキー、OAC |
 | 構成例 | [SAM・Lambda・CloudFront のデプロイ](sam-lambda-cloudfront.md) | 各サービスを組み合わせるときの値の受け渡し |
 | Database | [Aurora のインスタンスと共有ストレージ](aurora-architecture.md) | AZ、インスタンス、ストレージの区別 |

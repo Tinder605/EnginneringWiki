@@ -10,7 +10,7 @@
 | 6 | 7 | 8 | 9 | 10 | [11 (8)](calendar.md#2026-12-11) | 12 |
 | 13 | 14 | 15 | 16 | 17 | [18 (6)](calendar.md#2026-12-18) | [19](calendar.md#2026-12-19) |
 | [20 (11)](calendar.md#2026-12-20) | 21 | 22 | 23 | 24 | [25 (7)](calendar.md#2026-12-25) | 26 |
-| [27](calendar.md#2026-12-27) | 28 | [29 (8)](calendar.md#2026-12-29) | [30 (13)](calendar.md#2026-12-30) | 31 |   |   |
+| [27](calendar.md#2026-12-27) | 28 | [29 (8)](calendar.md#2026-12-29) | [30 (19)](calendar.md#2026-12-30) | 31 |   |   |
 
 ## 2026-12-30
 
@@ -27,6 +27,12 @@
 - [VPC Endpoint と AWS PrivateLink：AWS サービスへの経路](aws/network/vpc-endpoints.md)
 - [VPC Peering：2つの VPC を直接接続](aws/network/vpc-peering.md)
 - [Amazon VPC：CIDR・サブネット・経路と許可](aws/network/vpc.md)
+- [Amazon ECS Anywhere](aws/serverless/ecs-anywhere.md)
+- [Amazon ECS：Task と Service](aws/serverless/ecs.md)
+- [Amazon EKS Anywhere](aws/serverless/eks-anywhere.md)
+- [Amazon EKS Hybrid Nodes](aws/serverless/eks-hybrid-nodes.md)
+- [Amazon EKS：Kubernetes の実行単位](aws/serverless/eks.md)
+- [AWS Fargate：コンテナの実行基盤](aws/serverless/fargate.md)
 
 ## 2026-12-29
 

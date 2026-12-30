@@ -75,6 +75,13 @@ nav:
       - Deployment:
           - SAM・Lambda・CloudFront: aws/sam-lambda-cloudfront.md
       - Serverless:
+          - Overview: aws/serverless/index.md
+          - Amazon ECS: aws/serverless/ecs.md
+          - Amazon EKS: aws/serverless/eks.md
+          - AWS Fargate: aws/serverless/fargate.md
+          - Amazon ECS Anywhere: aws/serverless/ecs-anywhere.md
+          - Amazon EKS Anywhere: aws/serverless/eks-anywhere.md
+          - Amazon EKS Hybrid Nodes: aws/serverless/eks-hybrid-nodes.md
           - SAM: aws/serverless/sam.md
           - Lambda: aws/serverless/lambda.md
       - Edge:
