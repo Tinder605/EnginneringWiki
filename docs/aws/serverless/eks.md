@@ -1,6 +1,5 @@
 ---
-date: 2026-12-30
-created: 2026-12-31
+date: 2026-12-31
 ---
 
 # Amazon EKS：Kubernetes の実行単位

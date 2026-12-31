@@ -1,10 +1,10 @@
 # AWS Serverless / コンテナ
 
-この分類では Lambda と SAM に加え、2026年12月30日に学んだコンテナ関連サービスをサービスごとに整理する。ECS と EKS は**管理方式**であり、実行環境に EC2 や Fargate を選べる。Fargate はサーバー管理を AWS に任せる**実行基盤**。したがって、この分類にあるすべての構成がサーバーレスになるわけではない。[AWS 公式: コンテナサービスの選択](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html)
+この分類では Lambda と SAM に加え、12月30日の共有会話から12月31日に整理したコンテナ関連サービスをサービスごとに記録する。ECS と EKS は**管理方式**であり、実行環境に EC2 や Fargate を選べる。Fargate はサーバー管理を AWS に任せる**実行基盤**。したがって、この分類にあるすべての構成がサーバーレスになるわけではない。[AWS 公式: コンテナサービスの選択](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html)
 
 ![AWS SAA コンテナ総復習。ECS、EKS、Fargate、Anywhere、AZ 分散と障害時の概念図](../../assets/aws/serverless/ecs-eks-saa.png)
 
-この画像は[共有会話](https://chatgpt.com/share/6b3573a0-b06c-83ec-b2ad-e197dcd0c1fe)の**最後に作成された画像**。構成と「毎秒120件」の値は説明用の例で、実際の配置・性能測定・復旧時間を示さない。用語の対応も一対一の製品互換を意味しない。
+この画像は[共有会話](https://chatgpt.com/share/6b3573a0-b06c-83ec-b2ad-e197dcd0c1fe)の**最後に作成された画像**で、画像内の日付は会話の日付（2026年12月30日）。記事の日付は整理した12月31日とした。構成と「毎秒120件」の値は説明用の例で、実際の配置・性能測定・復旧時間を示さない。用語の対応も一対一の製品互換を意味しない。
 
 ## サービス別の記事
 
