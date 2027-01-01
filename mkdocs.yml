@@ -45,6 +45,12 @@ nav:
   - Calendar: calendar.md
   - AWS:
       - Overview: aws/index.md
+      - フロントエンドのWebとモバイル:
+          - Overview: aws/frontend-mobile/index.md
+          - AWS Amplify Hosting: aws/frontend-mobile/amplify.md
+          - AWS Device Farm: aws/frontend-mobile/device-farm.md
+          - AWS X-Ray: aws/frontend-mobile/x-ray.md
+          - Amazon Pinpoint: aws/frontend-mobile/pinpoint.md
       - Aurora のインスタンスと共有ストレージ: aws/aurora-architecture.md
       - Database:
           - Overview: aws/database/index.md

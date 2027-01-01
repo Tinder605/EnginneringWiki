@@ -6,6 +6,7 @@ AWS のサービスを、単独の役割と組み合わせ方の両方から学�
 
 | 分野 | 記事 | 主な観点 |
 | --- | --- | --- |
+| フロントエンドのWebとモバイル | [サービス別の一覧](frontend-mobile/index.md) | Amplify Hosting、Device Farm、X-Ray、Pinpointと周辺ツール |
 | Infrastructure as Code | [AWS SAM](serverless/sam.md) | CloudFormation との関係、ビルドとデプロイ、Outputs |
 | Compute | [AWS Lambda](serverless/lambda.md) | イベント、Function URL、同時実行、IAM |
 | Container / Serverless | [サービス別の一覧](serverless/index.md) | ECS、EKS、Fargate、Anywhere、Hybrid Nodes の役割と障害時の動き |

@@ -2,6 +2,24 @@
 
 記事は分野別フォルダで管理しています。記事の記録対象日から探せます。
 
+### 2027年1月
+
+| 日 | 月 | 火 | 水 | 木 | 金 | 土 |
+| --- | --- | --- | --- | --- | --- | --- |
+|   |   |   |   |   | [1 (4)](calendar.md#2027-01-01) | 2 |
+| 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+| 17 | 18 | 19 | 20 | 21 | 22 | 23 |
+| 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+| 31 |   |   |   |   |   |   |
+
+## 2027-01-01
+
+- [AWS Amplify Hosting](aws/frontend-mobile/amplify.md)
+- [AWS Device Farm](aws/frontend-mobile/device-farm.md)
+- [Amazon Pinpoint（旧サービス）](aws/frontend-mobile/pinpoint.md)
+- [AWS X-Ray](aws/frontend-mobile/x-ray.md)
+
 ### 2026年12月
 
 | 日 | 月 | 火 | 水 | 木 | 金 | 土 |
